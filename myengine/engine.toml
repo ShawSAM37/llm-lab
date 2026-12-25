@@ -1,0 +1,28 @@
+# ===================== MY ENGINE - KNOBS =====================
+# Change things below, save, then run:   python myengine/run.py
+# (or: python myengine/run.py some_other_file.toml)
+
+[prompt]
+user = "Explain how a KV cache speeds up LLM decoding in three sentences."
+system = "You are a helpful assistant."
+chat_template = true        # true = wrap in Qwen's chat format (<|im_start|>...) | false = raw text, the model just continues it
+
+[generation]
+max_new_tokens = 256        # how many tokens to write at most
+do_sample = false           # false = GREEDY (always the best token) | true = random pick, using the 4 knobs below
+temperature = 0.7           # (sampling) < 1 = safer, > 1 = wilder. must be above 0
+top_k = 40                  # (sampling) only the k best tokens may be picked. 0 = off
+top_p = 0.9                 # (sampling) keep the best tokens until their odds add up to this. 1.0 = off
+repetition_penalty = 1.1    # > 1 = avoid tokens already in the text. 1.0 = off (Qwen's own default is 1.1)
+seed = -1                   # same seed = same random choices. -1 = new random seed every run
+
+[engine]
+precision = "float32"       # "float32" = 4 bytes per number, exact | "bfloat16" = 2 bytes, half the memory, tiny rounding
+device = "cuda"             # "cuda" = graphics card | "cpu" = processor (slow)
+kv_cache = true             # true = remember every token's keys/values (fast) | false = re-read the whole text each token
+context = 4096              # (kv_cache) tokens the cache is reserved for, up front: prompt + answer must fit (256-32768)
+
+[show]
+prompt = true               # print the exact text the model receives (with the chat format)
+first_token_odds = 5        # table of the N most likely first tokens before writing. 0 = off
+speed = true                # time to first token, tokens/s, graphics memory used

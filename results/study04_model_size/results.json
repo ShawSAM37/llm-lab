@@ -1,0 +1,128 @@
+[
+ {
+  "setting": "qwen-0.5b_4bit",
+  "group": "Qwen 0.5B",
+  "seed": 1,
+  "run": 55,
+  "params": 2162688,
+  "before": 61.4,
+  "after": 84.4,
+  "exact_after": 84.4,
+  "per_class": {
+   "World": 82.1,
+   "Sports": 99.2,
+   "Business": 91.0,
+   "Sci/Tech": 63.6
+  },
+  "heldout_start": 0.446,
+  "heldout_end": 0.133,
+  "heldout_best": 0.121,
+  "heldout_best_step": 250,
+  "seconds": 132
+ },
+ {
+  "setting": "qwen-0.5b_4bit",
+  "group": "Qwen 0.5B",
+  "seed": 2,
+  "run": 56,
+  "params": 2162688,
+  "before": 61.4,
+  "after": 87.4,
+  "exact_after": 87.4,
+  "per_class": {
+   "World": 88.9,
+   "Sports": 97.7,
+   "Business": 87.2,
+   "Sci/Tech": 75.2
+  },
+  "heldout_start": 0.446,
+  "heldout_end": 0.112,
+  "heldout_best": 0.112,
+  "heldout_best_step": 300,
+  "seconds": 119
+ },
+ {
+  "setting": "qwen-0.5b_4bit",
+  "group": "Qwen 0.5B",
+  "seed": 3,
+  "run": 57,
+  "params": 2162688,
+  "before": 61.4,
+  "after": 84.0,
+  "exact_after": 84.0,
+  "per_class": {
+   "World": 86.3,
+   "Sports": 97.7,
+   "Business": 58.6,
+   "Sci/Tech": 95.0
+  },
+  "heldout_start": 0.446,
+  "heldout_end": 0.134,
+  "heldout_best": 0.12,
+  "heldout_best_step": 250,
+  "seconds": 132
+ },
+ {
+  "setting": "qwen-1.5b_4bit",
+  "group": "Qwen 1.5B",
+  "seed": 1,
+  "run": 58,
+  "params": 4358144,
+  "before": 73.6,
+  "after": 82.2,
+  "exact_after": 82.2,
+  "per_class": {
+   "World": 82.9,
+   "Sports": 98.4,
+   "Business": 94.7,
+   "Sci/Tech": 50.4
+  },
+  "heldout_start": 0.269,
+  "heldout_end": 0.172,
+  "heldout_best": 0.114,
+  "heldout_best_step": 200,
+  "seconds": 193
+ },
+ {
+  "setting": "qwen-1.5b_4bit",
+  "group": "Qwen 1.5B",
+  "seed": 2,
+  "run": 59,
+  "params": 4358144,
+  "before": 73.6,
+  "after": 87.0,
+  "exact_after": 87.0,
+  "per_class": {
+   "World": 94.0,
+   "Sports": 93.8,
+   "Business": 82.0,
+   "Sci/Tech": 78.5
+  },
+  "heldout_start": 0.269,
+  "heldout_end": 0.133,
+  "heldout_best": 0.126,
+  "heldout_best_step": 250,
+  "seconds": 339
+ },
+ {
+  "setting": "qwen-1.5b_4bit",
+  "group": "Qwen 1.5B",
+  "seed": 3,
+  "run": 60,
+  "params": 4358144,
+  "before": 73.6,
+  "after": 86.8,
+  "exact_after": 86.8,
+  "per_class": {
+   "World": 85.5,
+   "Sports": 96.1,
+   "Business": 78.2,
+   "Sci/Tech": 87.6
+  },
+  "heldout_start": 0.269,
+  "heldout_end": 0.109,
+  "heldout_best": 0.109,
+  "heldout_best_step": 300,
+  "seconds": 751
+ }
+]

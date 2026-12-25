@@ -1,0 +1,254 @@
+[
+ {
+  "setting": "50_articles",
+  "group": "50 articles",
+  "seed": 1,
+  "run": 43,
+  "params": 2162688,
+  "before": 62.8,
+  "after": 83.6,
+  "exact_after": 83.6,
+  "per_class": {
+   "World": 88.0,
+   "Sports": 96.9,
+   "Business": 81.2,
+   "Sci/Tech": 67.8
+  },
+  "heldout_start": 0.377,
+  "heldout_end": 0.18,
+  "heldout_best": 0.158,
+  "heldout_best_step": 125,
+  "seconds": 104
+ },
+ {
+  "setting": "50_articles",
+  "group": "50 articles",
+  "seed": 2,
+  "run": 44,
+  "params": 2162688,
+  "before": 62.8,
+  "after": 83.8,
+  "exact_after": 83.8,
+  "per_class": {
+   "World": 87.2,
+   "Sports": 96.1,
+   "Business": 82.0,
+   "Sci/Tech": 69.4
+  },
+  "heldout_start": 0.377,
+  "heldout_end": 0.186,
+  "heldout_best": 0.161,
+  "heldout_best_step": 75,
+  "seconds": 109
+ },
+ {
+  "setting": "50_articles",
+  "group": "50 articles",
+  "seed": 3,
+  "run": 45,
+  "params": 2162688,
+  "before": 62.8,
+  "after": 83.6,
+  "exact_after": 83.6,
+  "per_class": {
+   "World": 87.2,
+   "Sports": 96.9,
+   "Business": 81.2,
+   "Sci/Tech": 68.6
+  },
+  "heldout_start": 0.377,
+  "heldout_end": 0.177,
+  "heldout_best": 0.151,
+  "heldout_best_step": 75,
+  "seconds": 106
+ },
+ {
+  "setting": "150_articles",
+  "group": "150 articles",
+  "seed": 1,
+  "run": 46,
+  "params": 2162688,
+  "before": 62.8,
+  "after": 85.2,
+  "exact_after": 85.2,
+  "per_class": {
+   "World": 80.3,
+   "Sports": 98.4,
+   "Business": 80.5,
+   "Sci/Tech": 81.0
+  },
+  "heldout_start": 0.377,
+  "heldout_end": 0.176,
+  "heldout_best": 0.148,
+  "heldout_best_step": 200,
+  "seconds": 96
+ },
+ {
+  "setting": "150_articles",
+  "group": "150 articles",
+  "seed": 2,
+  "run": 47,
+  "params": 2162688,
+  "before": 62.8,
+  "after": 84.0,
+  "exact_after": 84.0,
+  "per_class": {
+   "World": 76.9,
+   "Sports": 96.1,
+   "Business": 70.7,
+   "Sci/Tech": 92.6
+  },
+  "heldout_start": 0.377,
+  "heldout_end": 0.192,
+  "heldout_best": 0.138,
+  "heldout_best_step": 150,
+  "seconds": 98
+ },
+ {
+  "setting": "150_articles",
+  "group": "150 articles",
+  "seed": 3,
+  "run": 48,
+  "params": 2162688,
+  "before": 62.8,
+  "after": 85.0,
+  "exact_after": 85.0,
+  "per_class": {
+   "World": 75.2,
+   "Sports": 98.4,
+   "Business": 72.2,
+   "Sci/Tech": 94.2
+  },
+  "heldout_start": 0.377,
+  "heldout_end": 0.193,
+  "heldout_best": 0.131,
+  "heldout_best_step": 150,
+  "seconds": 109
+ },
+ {
+  "setting": "600_articles",
+  "group": "600 articles",
+  "seed": 1,
+  "run": 49,
+  "params": 2162688,
+  "before": 62.8,
+  "after": 86.4,
+  "exact_after": 86.4,
+  "per_class": {
+   "World": 87.2,
+   "Sports": 96.9,
+   "Business": 71.4,
+   "Sci/Tech": 90.9
+  },
+  "heldout_start": 0.377,
+  "heldout_end": 0.134,
+  "heldout_best": 0.122,
+  "heldout_best_step": 225,
+  "seconds": 103
+ },
+ {
+  "setting": "600_articles",
+  "group": "600 articles",
+  "seed": 2,
+  "run": 50,
+  "params": 2162688,
+  "before": 62.8,
+  "after": 87.4,
+  "exact_after": 87.4,
+  "per_class": {
+   "World": 79.5,
+   "Sports": 96.9,
+   "Business": 84.2,
+   "Sci/Tech": 88.4
+  },
+  "heldout_start": 0.377,
+  "heldout_end": 0.119,
+  "heldout_best": 0.113,
+  "heldout_best_step": 275,
+  "seconds": 101
+ },
+ {
+  "setting": "600_articles",
+  "group": "600 articles",
+  "seed": 3,
+  "run": 51,
+  "params": 2162688,
+  "before": 62.8,
+  "after": 85.4,
+  "exact_after": 85.4,
+  "per_class": {
+   "World": 88.0,
+   "Sports": 97.7,
+   "Business": 88.0,
+   "Sci/Tech": 66.9
+  },
+  "heldout_start": 0.377,
+  "heldout_end": 0.126,
+  "heldout_best": 0.114,
+  "heldout_best_step": 200,
+  "seconds": 106
+ },
+ {
+  "setting": "2400_articles",
+  "group": "2400 articles",
+  "seed": 1,
+  "run": 52,
+  "params": 2162688,
+  "before": 62.8,
+  "after": 87.4,
+  "exact_after": 87.4,
+  "per_class": {
+   "World": 80.3,
+   "Sports": 98.4,
+   "Business": 88.7,
+   "Sci/Tech": 81.0
+  },
+  "heldout_start": 0.377,
+  "heldout_end": 0.112,
+  "heldout_best": 0.112,
+  "heldout_best_step": 275,
+  "seconds": 107
+ },
+ {
+  "setting": "2400_articles",
+  "group": "2400 articles",
+  "seed": 2,
+  "run": 53,
+  "params": 2162688,
+  "before": 62.8,
+  "after": 87.0,
+  "exact_after": 87.0,
+  "per_class": {
+   "World": 79.5,
+   "Sports": 95.3,
+   "Business": 81.2,
+   "Sci/Tech": 91.7
+  },
+  "heldout_start": 0.377,
+  "heldout_end": 0.122,
+  "heldout_best": 0.12,
+  "heldout_best_step": 250,
+  "seconds": 109
+ },
+ {
+  "setting": "2400_articles",
+  "group": "2400 articles",
+  "seed": 3,
+  "run": 54,
+  "params": 2162688,
+  "before": 62.8,
+  "after": 81.0,
+  "exact_after": 81.0,
+  "per_class": {
+   "World": 85.5,
+   "Sports": 99.2,
+   "Business": 91.7,
+   "Sci/Tech": 45.5
+  },
+  "heldout_start": 0.377,
+  "heldout_end": 0.177,
+  "heldout_best": 0.121,
+  "heldout_best_step": 250,
+  "seconds": 108
+ }
+]

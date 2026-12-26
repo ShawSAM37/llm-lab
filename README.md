@@ -7,7 +7,7 @@ Two self-contained pieces live here:
 1. **`myengine/`** — a hand-written PyTorch forward pass, KV cache, and sampler for **Qwen2.5-0.5B-Instruct** that reads raw `model.safetensors` bytes directly (no `transformers`, no `safetensors`).
 2. **`results/`** — **51 LoRA fine-tuning runs** across 4 multi-seed studies (`study01`–`study04`) on AG News (3 seeds per setting, evaluated on 500 unseen test articles).
 
-**Author:** Sameer Shaw · [Portfolio](https://shawsam37.github.io) · [GitHub](https://github.com/ShawSAM37)
+**Author:** Sameer Shaw · [Case study](https://shawsam37.github.io/work/llm-lab/) · [Portfolio](https://shawsam37.github.io) · [GitHub](https://github.com/ShawSAM37)
 
 ---
 
